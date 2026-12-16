@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/hero-banner.svg" alt="Jonathan Tuppia — Backend Engineer, Java, Spring Boot & Agentic AI Systems" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Jonathan Tuppia Lozano — Backend Engineer, Java, Spring Boot & Agentic AI Systems" width="100%" />
 
 <br />
 
